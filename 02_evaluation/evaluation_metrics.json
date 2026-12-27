@@ -1,0 +1,34 @@
+[
+  {
+    "config": "before_chunk_180",
+    "chunk_words": 180,
+    "chunks": 94,
+    "pages": 42,
+    "correct": 22,
+    "total": 25,
+    "accuracy_percent": 88.0,
+    "easy_correct": 8,
+    "hard_correct": 9,
+    "refusal_correct": 5,
+    "made_up_count": 1,
+    "made_up_percent": 4.0,
+    "avg_seconds": 0.0011,
+    "peak_memory_mb": 34.7
+  },
+  {
+    "config": "after_chunk_420",
+    "chunk_words": 420,
+    "chunks": 45,
+    "pages": 42,
+    "correct": 23,
+    "total": 25,
+    "accuracy_percent": 92.0,
+    "easy_correct": 9,
+    "hard_correct": 9,
+    "refusal_correct": 5,
+    "made_up_count": 0,
+    "made_up_percent": 0.0,
+    "avg_seconds": 0.0012,
+    "peak_memory_mb": 36.3
+  }
+]
