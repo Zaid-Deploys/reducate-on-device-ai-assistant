@@ -1,0 +1,26 @@
+rank,university,city,state,source_url,ai_programme_strength_5,student_scale_5,city_industry_access_5,innovation_infrastructure_5,decision_agility_5,coding_pro_fit_5,total_30,why_this_score
+1,Vellore Institute of Technology,Vellore,Tamil Nadu,https://vit.ac.in,5,5,3,5,4,5,27,"Large private university with strong computer science demand and many engineering students, so an AI Centre of Excellence can reach many cohorts fast."
+2,SRM Institute of Science and Technology,Chennai,Tamil Nadu,https://www.srmist.edu.in,5,5,4,4,4,5,27,"Very large private university near Chennai industry, with broad engineering intake and clear scope for AI labs, exams and interview preparation."
+3,Amity University,Noida,Uttar Pradesh,https://www.amity.edu,4,5,5,4,4,5,27,"Large private university group in the Delhi NCR market, useful for scale, visibility and employer facing AI programmes."
+4,Manipal Academy of Higher Education,Manipal,Karnataka,https://manipal.edu,5,4,3,5,4,5,26,Well known private university with strong technology programmes and a premium student base that can support an AI enabled campus story.
+5,PES University,Bengaluru,Karnataka,https://pes.edu,5,3,5,4,4,5,26,"Bengaluru private university known for computer science and engineering, a natural fit for AI labs and interview preparation."
+6,Mahindra University,Hyderabad,Telangana,https://www.mahindrauniversity.edu.in,4,2,5,5,5,5,26,"Newer private university in Hyderabad with technology focus and industry backing, likely open to building an AI campus from the start."
+7,Chandigarh University,Mohali,Punjab,https://www.cuchd.in,4,5,3,4,5,4,25,"Fast growing private university with large intake and strong placement marketing, likely to value AI differentiation."
+8,Shiv Nadar University,Greater Noida,Uttar Pradesh,https://snu.edu.in,4,3,5,5,4,4,25,Research focused private university near Delhi NCR with an innovation friendly image.
+9,Bennett University,Greater Noida,Uttar Pradesh,https://www.bennett.edu.in,4,3,5,4,5,4,25,"Private university in Greater Noida with computer science focus and media group backing, good for visible launches."
+10,Galgotias University,Greater Noida,Uttar Pradesh,https://www.galgotiasuniversity.edu.in,4,4,5,3,5,4,25,Large private university in a dense education market where differentiation matters and decisions can move fast.
+11,REVA University,Bengaluru,Karnataka,https://www.reva.edu.in,4,4,5,3,5,4,25,Bengaluru private university with engineering volume in a strong hiring market and likely appetite for differentiation.
+12,Lovely Professional University,Phagwara,Punjab,https://www.lpu.in,4,5,2,4,5,4,24,"One of the largest private campuses by student volume, so even a small conversion rate can mean many learners."
+13,Sharda University,Greater Noida,Uttar Pradesh,https://www.sharda.ac.in,4,4,5,3,4,4,24,"Broad private university with engineering and health programmes, useful for cross discipline AI use cases."
+14,Jain University,Bengaluru,Karnataka,https://www.jainuniversity.ac.in,4,4,5,3,4,4,24,Bengaluru private university with technology and management demand in a major hiring city.
+15,NMIMS University,Mumbai,Maharashtra,https://www.nmims.edu,4,4,5,4,3,4,24,Mumbai private university with strong professional programmes and employer access in a financial capital.
+16,KIIT University,Bhubaneswar,Odisha,https://kiit.ac.in,4,5,2,4,4,4,23,"Very large private university with broad programmes and scale, useful for reaching many students in eastern India."
+17,Plaksha University,Mohali,Punjab,https://plaksha.edu.in,5,1,3,5,5,4,23,"Small technology focused private university with a modern curriculum. Low scale today, high fit for a flagship pilot."
+18,BITS Pilani,Pilani,Rajasthan,https://www.bits-pilani.ac.in,5,3,2,5,3,4,22,"Highly reputed private institute with strong engineering quality. Harder to win, but a reference logo would carry weight."
+19,Christ University,Bengaluru,Karnataka,https://christuniversity.in,3,4,5,3,3,4,22,"Large Bengaluru private university with strong student volume and employer access, even though core identity is broader than engineering."
+20,Symbiosis International University,Pune,Maharashtra,https://www.siu.edu.in,3,4,4,4,3,4,22,"Well known private university group in Pune with management, law and technology demand."
+21,GITAM University,Visakhapatnam,Andhra Pradesh,https://www.gitam.edu,4,4,3,3,4,4,22,"Large private university with engineering demand and multiple campuses, useful for scale in southern India."
+22,Thapar Institute of Engineering and Technology,Patiala,Punjab,https://www.thapar.edu,5,3,2,4,3,4,21,Strong private engineering institute with credible computer science outcomes and scope for advanced AI offerings.
+23,Ashoka University,Sonipat,Haryana,https://www.ashoka.edu.in,3,2,4,5,4,3,21,"Premium liberal arts university. Smaller technical base, but strong brand and interest in interdisciplinary AI."
+24,O.P. Jindal Global University,Sonipat,Haryana,https://jgu.edu.in,3,3,4,4,4,3,21,"Large private university with professional programmes where AI for law, business and public policy can fit."
+25,Krea University,Sri City,Andhra Pradesh,https://krea.edu.in,3,1,3,5,5,3,20,Small premium private university with interdisciplinary focus. Better as a brand pilot than a volume play.
